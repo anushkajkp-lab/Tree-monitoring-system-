@@ -35,3 +35,5 @@ git push -u origin main
 
 The SQLite database is created locally at first launch and is not included in Git.
 Sample records are labelled `SIMULATED`; replace them with verified field data when available.
+Tree registration prototype implemented using Python Flask and SQLite.
+Supports unique tree IDs, tree health details, and saved record viewing.
